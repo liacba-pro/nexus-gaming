@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAMES</title>
+    <link rel="stylesheet" href="../css/games.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+        <header>
+            <nav>
+                <div class="container-nav">
+                    <h2>GAMES</h2>
+
+                    <!-- buscar barra -->
+
+                    <div class="search-bar">
+                        <input type="search" placeholder="search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <div class="game-filters">
+
+                <button class="filter-button active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-button" data-filter="puzzle">
+                    Puzzle
+                </button>
+
+                <button class="filter-button" data-filter="action">
+                    Action
+                </button>
+
+                <button class="filter-button" data-filter="rpg">
+                    RPG
+                </button>
+
+                <button class="filter-button" data-filter="shooter">
+                    Shooter
+                </button>
+
+            </div>
+
+            <section class="games" id="games">
+                
+            </section>
+
+            <p class="no-results">No games found </p>
+
+        </main>
+
+        <script>
+            console.log("HTML funcionando");
+        </script>
+
+        <script src="../js/games.js"></script>
+</body>
+</html>

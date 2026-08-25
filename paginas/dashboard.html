@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS | Dashboard</title>
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="container-nav">
+                <div class="logo">
+                    <a href="../index.html">
+                        <img src="../more/img/logo-nexus.png" alt="NEXUS Logo">
+                    </a>
+                </div>
+
+                <div class="nav-links">
+                    <a href="#dashboard">
+                        Dashboard
+                    </a>
+
+                    <a href="#games">
+                        My Games
+                    </a>
+
+                    <a href="#favorites">
+                        Favorites
+                    </a>
+
+                </div>
+
+                <!-- PERFIL -->
+
+                <div class="user-profile">
+
+                    <button class="profile-button" id="profile-button">
+
+                        <div class="user-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <span class="username"></span>
+
+                        <i class="fa-solid fa-chevron-down arrow-profile"></i>
+
+                    </button>
+
+
+                    <div class="profile-menu">
+
+                        <a href="#" class="profile-option">
+                            <i class="fa-solid fa-user"></i>
+                            My Profile
+                        </a>
+
+                        <a href="#" class="profile-option">
+                            <i class="fa-solid fa-gear"></i>
+                            Settings
+                        </a>
+
+                        <a href="#favorites" class="profile-option">
+                            <i class="fa-solid fa-heart"></i>
+                            Favorites
+                        </a>
+
+
+                        <div class="profile-line"></div>
+
+
+                        <button class="logout-button">
+                            <i class="fa-solid fa-right-from-bracket"></i>
+                            Log out
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+        </nav>
+
+    </header>
+
+
+
+    <main id="dashboard">
+
+        <section class="welcome">
+            <div>
+                <p class="welcome-small">
+                    YOUR GAMING SPACE
+                </p>
+
+                <h1>
+                    Welcome back,
+                    <span class="welcome-name"></span>!
+                </h1>
+
+                <p class="welcome-text">
+                    Ready to discover new worlds
+                    and continue your gaming journey?
+                </p>
+
+            </div>
+
+
+            <div class="welcome-icon">
+                <i class="fa-solid fa-gamepad"></i>
+            </div>
+
+        </section>
+
+        <section class="stats">
+            <article class="stat-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-gamepad"></i>
+                </div>
+
+                <div>
+                    <p>My Games</p>
+                    <h2>12</h2>
+                </div>
+
+            </article>
+
+
+
+            <article class="stat-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <div>
+                    <p>Favorites</p>
+                    <h2>5</h2>
+                </div>
+
+            </article>
+
+
+
+            <article class="stat-card">
+                <div class="stat-icon">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+
+                <div>
+                    <p>Completed</p>
+                    <h2>8</h2>
+                </div>
+
+            </article>
+
+        </section>
+
+        <section class="dashboard-games" id="games">
+            <div class="section-title">
+                <div>
+                    <p>KEEP PLAYING</p>
+                    <h2>My Games</h2>
+                </div>
+
+                <a href="./games.html">
+                    Explore Games
+                </a>
+
+            </div>
+
+
+            <div class="games-grid">
+                <article class="dashboard-game-card">
+                    <img src="../more/img/game1.jpg" alt="Game">
+
+                    <div class="game-info">
+                        <h3>Call of Duty</h3>
+                        <p>Action / Shooter</p>
+                    </div>
+
+                </article>
+
+
+
+                <article class="dashboard-game-card">
+                    <img src="../more/img/game2.jpg" alt="Game" >
+
+                    <div class="game-info">
+                        <h3>Elden Ring</h3>
+                        <p>RPG / Adventure</p>
+                    </div>
+
+                </article>
+
+                <article class="dashboard-game-card">
+                    <img src="../more/img/game3.jpg" alt="Game" >
+
+                    <div class="game-info">
+                        <h3>Forza Horizon 5</h3>
+                        <p>Racing</p>
+                    </div>
+                </article>
+
+                <article class="dashboard-game-card">
+                    <img src="../more/img/game4.jpg" alt="Game">
+                    <div class="game-info">
+                        <h3>FC 26</h3>
+                        <p>Sports</p>
+                    </div>
+                </article>
+            </div>
+
+        </section>
+
+        <section class="favorites" id="favorites">
+            <div class="section-title">
+                <div>
+                    <p>YOUR PICKS</p>
+                    <h2>Favorites</h2>
+                </div>
+
+            </div>
+
+            <div class="favorites-list">
+                <div class="favorite-item">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Cyberpunk</span>
+                </div>
+
+
+                <div class="favorite-item">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>The Witcher</span>
+                </div>
+
+
+                <div class="favorite-item">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Need For Speed</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="../js/dashboard.js"></script>
+
+</body>
+
+</html>
+

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS Gaming | Gaming Platform</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <meta property="og:title" content="NEXUS Gaming | Gaming Platform">
+    <meta property="og:description" content="A responsive gaming platform built with HTML, CSS and JavaScript.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://liacba-pro.github.io/nexus-gaming/">
+    <meta property="og:image" content="https://liacba-pro.github.io/nexus-gaming/more/img/preview.png">
+</head>
+
+<body>
+    <header>
+        <nav> 
+            <div class="container-nav">
+                <div class="logo">
+                    <a href="#"><img src="./more/img/logo-nexus.png" alt="nexus.img"></a>
+                </div>
+
+                <!-- Boton hamburguesa -->
+
+                <button class="menu-hamburguesa" id="menu-hamburguesa" aria-label="Abrir menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div class="section-list">
+                    <ul>
+                        <li><a href="./paginas/games.html" target="_blank">Games</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>  
+
+                <strong><a class="login" href="./paginas/login.html"  target="_blank">LogIn</a></strong>
+            </div>
+
+        </nav>
+    </header>
+
+        <main>
+            <section class="hero-main">
+                <div class="hero-carrusel">
+
+                    <div class="hero-carrusel2 active">
+                        <img src="./more/img/img1.jpg" alt="Gaming">
+                    </div>
+
+                    <div class="hero-carrusel2">
+                        <img src="./more/img/img2.jpg" alt="Gaming">
+                    </div>
+
+                    <div class="hero-carrusel2">
+                        <img src="./more/img/img3.jpg" alt="Gaming">
+                    </div>
+
+                    <div class="hero-carrusel2">
+                        <img src="./more/img/img4.jpg" alt="Gaming">
+                    </div>
+
+                    <div class="hero-carrusel2">
+                        <img src="./more/img/img5.jpg" alt="Gaming">
+                    </div>
+
+                    <div class="hero-pts">
+                        <button class="pto active" data-slide="0"></button>
+                        <button class="pto" data-slide="1"></button>
+                        <button class="pto" data-slide="2"></button>
+                        <button class="pto" data-slide="3"></button>
+                        <button class="pto" data-slide="4"></button>
+                    </div>
+
+                </div>
+
+                    <div class="container-main">
+                        <h1>LEVEL UP YOUR GAMING EXPERIENCE!</h1>
+
+                        <!-- Escribiir luego algo para la descripcion de la pagina -->
+
+                        <p>A modern gaming platform designed to help players discover new games, organize their collection, and track their gaming progress.
+                        </p>
+
+                        <div class="section-list-hero">
+                            <ul>
+                                <li><a href="#">Discover</a></li>
+                                <li><a href="#">Track</a></li>
+                                <li><a href="#">Complete</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="hero-buttons">
+                            <a href="./paginas/register.html"  target="_blank">GET STARTED</a>
+                            <a href="./paginas/games.html"  target="_blank">EXPLORE GAMES</a>
+                        </div>
+                    </div>
+                    
+                    
+            </section>
+
+            <section class="features" id="features">
+
+                    <article class="feature-card">
+                        <i class="fa-solid fa-gamepad"></i>
+                        <h2>GAME LIBRARY</h2>
+                        <p>Discover and organize your games</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <h2>TRACK PROGRESS</h2>
+                        <p>Keep track of your gaming activity</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <i class="fa-solid fa-trophy"></i>
+                        <h2>ACHIEVEMENTS</h2>
+                        <p>Complete challenges and unlock achievements</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <i class="fa-solid fa-chart-bar"></i>
+                        <h2>STATISTICS</h2>
+                        <p>Analyze your gaming performance</p>
+                    </article>
+
+            </section>
+
+            <section class="about" id="about">
+                <div class="about-container">
+                    <h2>ABOUT NEXUS</h2>
+                    <p>NEXUS is a gaming platform designed to help players discover games, track their progress and manage their gaming experience in one place</p>
+                </div>
+            </section>
+
+            <section class="cta">
+                <h2>Ready to level up?</h2>
+                <p>Create your NEXUS account and start your gaming journey</p>
+
+                <a href="./paginas/register.html"  target="_blank">GET STARTED</a>
+            </section>
+
+        </main>
+
+        <footer>
+            <div class="container-footer">
+                <div class="description-footer">
+                    <h2>NEXUS</h2>
+
+                    <!--icnono de nexus-->
+
+                    <p>Online para todos los gamers</p>
+
+                    <div class="iconos">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="#"><i class="fa-brands fa-discord"></i></a>
+
+                    </div>
+                </div>
+
+                <div class="links-options">
+                    <h2>LINKS OF INTEREST</h2>
+                    <ul>
+                        <li><a href="#">About Nexus</a></li>
+                        <li><a href="#">Teams</a></li>
+                        <li><a href="#">Claims</a></li>
+                        <li><a href="#">Technical support</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="links-legal">
+                    <h2>LEGAL</h2>
+                    <ul>
+                        <li><a href="#">Privacy policy</a></li>
+                        <li><a href="#">Legal notice</a></li>
+                        <li><a href="#">Internal information system</a></li>
+                        <li><a href="#">Cookie policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="information-footer">
+                    <h2>BULLETIN</h2>
+                    <p>Complete the form</p> 
+
+                    <form action="">
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        <button type="submit">SEND</button>
+                    </form>
+                </div>
+                
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>© 2026 NEXUS. ALL RIGHTS RESERVED.</p>
+
+                <div class="footer-legal">
+                    <a href="#">PRIVACY POLICY</a>
+                    <a href="#">TERMS OF SERVICE</a>
+                    <a href="#">COOKIE POLICY</a>
+                </div>
+
+            </div>
+        </footer>
+
+        <script src="./js/main.js"></script>
+</body>
+</html>

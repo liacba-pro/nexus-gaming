@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEXUS | Register</title>
+
+    <link rel="stylesheet" href="../css/auth.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="auth-container">
+
+        <section class="auth-card">
+
+            <h1>Create Account</h1>
+
+            <p class="auth-subtitle">
+                Join NEXUS and start your gaming journey.
+            </p>
+
+            <form id="register-form">
+
+                <div class="form-group">
+
+                    <label for="register-name">Username</label>
+
+                    <input
+                        type="text"
+                        id="register-name"
+                        placeholder="Choose a username"
+                    >
+
+                    <small class="error-message"></small>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="register-email">Email</label>
+
+                    <input
+                        type="email"
+                        id="register-email"
+                        placeholder="Enter your email"
+                    >
+
+                    <small class="error-message"></small>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="register-password">Password</label>
+
+                    <input
+                        type="password"
+                        id="register-password"
+                        placeholder="Create a password"
+                    >
+
+                    <small class="error-message"></small>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="confirm-password">
+                        Confirm Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        placeholder="Repeat your password"
+                    >
+
+                    <small class="error-message"></small>
+
+                </div>
+
+
+                <button type="submit" class="auth-button">
+                    Create Account
+                </button>
+
+            </form>
+
+
+            <p class="auth-switch">
+
+                Already have an account?
+
+                <a href="./login.html">
+                    Log in
+                </a>
+
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="../js/auth.js"></script>
+
+</body>
+</html>
+

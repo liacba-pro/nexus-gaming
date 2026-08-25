@@ -1,0 +1,228 @@
+:root {
+    --primary-color: #171b2d;
+    --accent-color: #7c5cff;
+    --accent-hover: #6847e8;
+
+    --background-dark: #0d1020;
+
+    --text-color: #ffffff;
+    --text-light: #b8bbca;
+    --error-color: #ff5c6c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--background-dark);
+    color: var(--text-color);
+}
+
+
+/*------------------------------------------ 
+----------------  CONTENEDOR  --------------
+-------------------------------------------- */
+
+.auth-container {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 2rem;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(124, 92, 255, 0.18),
+            transparent 30%
+        ),
+        var(--background-dark);
+}
+
+
+/*------------------------------------------ 
+-----------------  TARJETA  ----------------
+-------------------------------------------- */
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+
+    padding: 2.5rem;
+
+    background-color: var(--primary-color);
+
+    border: 1px solid rgba(124, 92, 255, 0.4);
+    border-radius: 20px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+
+/*------------------------------------------ 
+-----------------  TITULOS  ----------------
+-------------------------------------------- */
+
+.auth-card h1 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.auth-subtitle {
+    text-align: center;
+    color: var(--text-light);
+    margin-bottom: 2rem;
+}
+
+
+/*------------------------------------------ 
+----------------  FORMULARIO  -------------
+-------------------------------------------- */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+
+    padding: 0.8rem 1rem;
+
+    border: 1px solid #353952;
+    border-radius: 8px;
+
+    background-color: var(--background-dark);
+    color: var(--text-color);
+
+    outline: none;
+
+    transition: 0.3s ease;
+}
+
+.form-group input::placeholder {
+    color: #777b91;
+}
+
+.form-group input:focus {
+    border-color: var(--accent-color);
+
+    box-shadow:
+        0 0 0 3px rgba(124, 92, 255, 0.15);
+}
+
+.error-message {
+    min-height: 20px;
+
+    margin-top: 5px;
+
+    color: var(--error-color);
+    font-size: 0.8rem;
+}
+
+.auth-button {
+    width: 100%;
+
+    margin-top: 0.5rem;
+    padding: 0.8rem;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: var(--accent-color);
+    color: var(--text-color);
+
+    font-size: 1rem;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.auth-button:hover {
+    background-color: var(--accent-hover);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(124, 92, 255, 0.25);
+}
+
+
+/*------------------------------------------ 
+----------------  CAMBIAR  -----------------
+-------------------------------------------- */
+
+.auth-switch {
+    margin-top: 1.5rem;
+
+    text-align: center;
+
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.auth-switch a {
+    color: var(--accent-color);
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+/* ESTADOS DE VALIDACION */
+
+.form-group input.error {
+    border-color: #ff5c6c;
+
+    box-shadow:
+        0 0 0 3px rgba(255, 92, 108, 0.1);
+}
+
+.form-group input.success {
+    border-color: #4caf7d;
+
+    box-shadow:
+        0 0 0 3px rgba(76, 175, 125, 0.1);
+}
+
+
+/*------------------------------------------ 
+---------------  RESPONSIVE  ---------------
+-------------------------------------------- */
+
+@media (max-width: 480px) {
+
+    .auth-container {
+        padding: 1rem;
+    }
+
+    .auth-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .auth-card h1 {
+        font-size: 1.7rem;
+    }
+}
